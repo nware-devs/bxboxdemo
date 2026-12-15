@@ -1,0 +1,6 @@
+{
+  "name": "BXO Boxing – Más que boxeo en Lo Barnechea",
+  "description": "Academia y comunidad de boxeo, técnica, funcional y pesas en Lo Barnechea, La Dehesa. Clases para todos los niveles desde cero y primera clase de prueba gratis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

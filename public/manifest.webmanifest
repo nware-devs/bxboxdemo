@@ -1,0 +1,21 @@
+{
+  "name": "BXO Boxing – Más que boxeo en Lo Barnechea",
+  "short_name": "BXO Boxing",
+  "description": "Academia y comunidad de boxeo, técnica, funcional y pesas en San Lucas 230, Lo Barnechea.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#141413",
+  "icons": [
+    {
+      "src": "/assets/aistudio/icon-192_dc5ccaa8.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/aistudio/icon-512_dcb2c50e.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
