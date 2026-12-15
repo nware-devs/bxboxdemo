@@ -92,28 +92,27 @@ export const HeroAndGoals: React.FC<HeroAndGoalsProps> = ({
 
         {/* Top Intro Block */}
         <div className="relative z-10 max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-2 lg:pt-6">
-          <Reveal immediate y={12} className="lg:col-span-7 space-y-5">
-            <p className="text-xs font-light uppercase tracking-[0.16em] text-[#F4B400]">
-              Para todos los niveles
+          <Reveal immediate y={12} className="lg:col-span-7 space-y-4 sm:space-y-5">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#F4B400]">
+              Boxeo y entrenamiento para todos
             </p>
 
-            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-white text-balance">
-              BXO es más que boxeo
+            <h1 className="font-display text-3xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1] sm:leading-[0.95] text-white text-balance">
+              Entrena a tu ritmo.
             </h1>
 
-            <p className="m-text-5 text-white/90 max-w-xl">
-              Es entrenar, aprender, compartir y pasarlo bien. No importa si nunca has usado unos
-              guantes o si llevas años boxeando: en BXO siempre hay un lugar para ti.
+            <p className="text-base sm:text-xl leading-relaxed text-white/90 max-w-xl">
+              Boxeo, funcional y pesas en un ambiente cercano. No necesitas experiencia.
             </p>
 
-            <div className="pt-2 space-y-3">
+            <div className="pt-1 sm:pt-2 space-y-3">
               <div className="flex flex-wrap items-center gap-3">
                 <button
                   type="button"
                   onClick={() => onBookTrial('Box (Clase de prueba gratis)')}
                   className="m-btn group"
                 >
-                  <span>Quiero probar mi primera clase gratis</span>
+                  <span>Prueba una clase gratis</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]" />
                 </button>
                 <a
@@ -124,27 +123,27 @@ export const HeroAndGoals: React.FC<HeroAndGoalsProps> = ({
                       onNavigateClasses();
                     }
                   }}
-                  className="inline-flex items-center justify-center min-h-[46px] px-5 rounded-xl border border-white/25 bg-white/10 backdrop-blur-md hover:bg-white hover:text-[#141413] text-white text-sm font-semibold transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-[1px] whitespace-nowrap"
+                  className="hidden sm:inline-flex items-center justify-center min-h-[46px] px-5 rounded-xl border border-white/25 bg-white/10 backdrop-blur-md hover:bg-white hover:text-[#141413] text-white text-sm font-semibold transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-[1px] whitespace-nowrap"
                 >
-                  <span>Explorar nuestras clases</span>
+                  <span>Ver clases</span>
                 </a>
                 <button
                   type="button"
                   onClick={() => setReelOpen(true)}
-                  className="inline-flex items-center gap-2 min-h-[46px] px-3 text-white/85 hover:text-[#F4B400] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
+                  className="hidden sm:inline-flex items-center gap-2 min-h-[46px] px-3 text-white/85 hover:text-[#F4B400] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <Play className="w-4 h-4 fill-current text-[#F4B400]" />
                   <span>Ver ambiente real</span>
                 </button>
               </div>
               <p className="text-xs text-white/75">
-                Te prestamos guantes y vendas · No necesitas experiencia previa
+                Guantes y vendas incluidos para tu primera clase.
               </p>
             </div>
           </Reveal>
 
           {/* Real Upright Class Photography */}
-          <Reveal immediate delay={0.08} y={14} className="lg:col-span-5 flex justify-center lg:justify-end">
+          <Reveal immediate delay={0.08} y={14} className="hidden lg:flex lg:col-span-5 justify-center lg:justify-end">
             <div className="w-full max-w-md aspect-[4/3] rounded-2xl overflow-hidden border border-white/20 bg-[#22211e] shadow-[0_24px_60px_rgba(0,0,0,0.45)] group">
               <img
                 src={BXO_IMAGES.boxClass}
@@ -157,7 +156,7 @@ export const HeroAndGoals: React.FC<HeroAndGoalsProps> = ({
         </div>
 
         {/* Bottom Informative Disciplines Strip (Light All-Caps, Non-Clickable Look) */}
-        <div className="relative z-10 max-w-7xl w-full mx-auto pt-5 mt-8 border-t border-white/15">
+        <div className="relative z-10 hidden sm:block max-w-7xl w-full mx-auto pt-5 mt-8 border-t border-white/15">
           <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-y-4 lg:gap-y-0 lg:divide-x divide-white/10">
             {DISCIPLINES.map((disc) => (
               <li

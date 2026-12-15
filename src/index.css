@@ -98,6 +98,28 @@
   letter-spacing: -0.025em;
 }
 
+@media (max-width: 639px) {
+  .m-text-1 {
+    font-size: clamp(48px, 14vw, 64px);
+    line-height: 0.92;
+  }
+
+  .m-text-2 {
+    font-size: clamp(36px, 10vw, 46px);
+    line-height: 1;
+  }
+
+  .m-text-3 {
+    font-size: clamp(32px, 8vw, 40px);
+    line-height: 1.05;
+  }
+
+  .m-text-5 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
 .m-dot {
   display: inline-block;
   width: 0.19em;
