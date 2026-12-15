@@ -143,7 +143,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F5F4F0] text-[#141413]">
+    <div className="min-h-screen flex flex-col bg-background text-foreground">
       <Navbar
         currentPage={currentPage}
         onNavigate={(page) => navigateToPage(page)}
