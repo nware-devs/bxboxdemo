@@ -4,11 +4,18 @@
   --color-1: #141413;
   --color-2: #ffffff;
   --color-3: #f4b400;
-  --color-3-deep: #d99b00;
   --color-4: #f5f4f0;
-  --color-5: #b8b5ad;
-  --color-6: #5c5a54;
-  --color-7: #22211e;
+  --color-5: #5c5a54;
+  --background: var(--color-4);
+  --foreground: var(--color-1);
+  --card: var(--color-2);
+  --card-foreground: var(--color-1);
+  --primary: var(--color-3);
+  --primary-foreground: var(--color-1);
+  --muted: var(--color-4);
+  --muted-foreground: var(--color-5);
+  --border: color-mix(in srgb, var(--color-1) 14%, transparent);
+  --ring: var(--color-3);
   --font-1: "Gabarito", ui-sans-serif, system-ui, sans-serif;
   --font-2: "Onest", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
@@ -22,22 +29,61 @@
   --space-2: clamp(72px, 11vh, 148px);
 }
 
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --font-sans: "Onest", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Gabarito", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
 @layer base {
   html {
     font-family: var(--font-2);
     scroll-padding-top: 84px;
+    scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }
 
   body {
-    background: var(--color-2);
-    color: var(--color-1);
+    min-width: 320px;
+    background: var(--background);
+    color: var(--foreground);
     overflow-x: clip;
+    font-size: 16px;
+    line-height: 1.55;
   }
 
   h1, h2, h3, h4, .font-display {
     font-family: var(--font-1);
+    text-wrap: balance;
+  }
+
+  a, button, input, select, textarea, [tabindex]:not([tabindex="-1"]) {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: var(--color-3);
+    color: var(--color-1);
   }
 }
 
@@ -114,8 +160,9 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 46px;
-  padding: 0 24px;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 10px 24px;
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 12px;
   background: linear-gradient(180deg, #f7be1c 0%, #e5a400 100%);
@@ -130,7 +177,9 @@
   letter-spacing: -0.01em;
   text-decoration: none;
   cursor: pointer;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
   transition:
     background 0.24s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1),

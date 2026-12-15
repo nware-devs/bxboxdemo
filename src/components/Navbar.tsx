@@ -87,7 +87,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </a>
 
           {/* Zone 2: Dedicated Route Nav Links */}
-          <nav aria-label="Navegación principal" className="hidden md:flex items-center gap-8">
+          <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-6 xl:gap-8">
             {NAV_ITEMS.map((item) => {
               const isActive = currentPage === item.route;
               return (
@@ -127,7 +127,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={() => setMobileOpen(true)}
               aria-label="Abrir menú"
               aria-expanded={mobileOpen}
-              className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl border border-white/25 bg-[#141413]/60 backdrop-blur-md text-white hover:border-[#F4B400] hover:text-[#F4B400] transition-colors cursor-pointer"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-white/25 bg-[#141413]/60 backdrop-blur-md text-white hover:border-[#F4B400] hover:text-[#F4B400] transition-colors cursor-pointer"
             >
               <Menu className="w-5 h-5" />
             </button>
